@@ -1,4 +1,5 @@
-This is the main program.  It will do the IP check and updates to CloudFlare.
+This is the main program.  It will do the IP check and updates to CloudFlare.  
+It is recommended to set the main program permissions to 'chmod 750' to prevent unauthorized users from running the command and possibly getting your Cloudflare API Token.
 
 Possible switches:
 * -h or --help:  Print the help message
