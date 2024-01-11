@@ -9,4 +9,4 @@ Possible switches:
 The query tool will print your zone info to the screen.  It also outputs the zone_id and record_id lines so you can copy and paste them into your cfauth.ini file at the end of the output.  In order for the query to work you must have a bearer_token configured in [zone_1] of the cfauth.ini file.  
 <**New in V1.0**> - the query tool will query zones for any configured bearer_tokens in the configuration file.
 
-The service switch will run the tool in a loop.  The IP check will be done every (time_wait) seconds as configured in the cfauth.ini file.  If the time_wait is not configured the default of 300 seconds (5 minutes) is used.
+The service switch will run the tool in a loop.  The IP check will be done every (time_wait) seconds as configured in the cfauth.ini file.  If the time_wait is not configured the default of 300 seconds (5 minutes) is used.  If you are running the tool as a service it is recommended to get a whatismyip API token to prevent your queries from being rate limited or blocked.
