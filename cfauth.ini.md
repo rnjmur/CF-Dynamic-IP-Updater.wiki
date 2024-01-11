@@ -1,4 +1,5 @@
-The cfauth.ini file contains the config used to access the CloudFlare API.
+The cfauth.ini file contains the config used to access the CloudFlare API.  
+Any configuration files (ex. cfauth.ini) permissions should be set to 'chmod 600' or 'chmod 640' to prevent unauthorized users from viewing the file and possibly acquiring your Cloudflare API Token.
 
 The [global] section has the time_wait setting in seconds.  This is used for the wait time between queries when running as a service or daemon.
 
