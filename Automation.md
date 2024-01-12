@@ -36,3 +36,22 @@ I will answer a quick question that you may think of - why not use `/bin/python3
 
 ## Running as a daemon:
 
+Running the program as a daemon has some advantages over cron.  First, the daemon system (systemctl) handles the program starting, stopping, and monitoring.  Second, it is easier to control the user running the program.  Third, if there are issues the systemd logs can provide additional information about errors.  
+
+First we create the service file named `cf-dyn-ip-updater.service`:
+
+`[Unit]`  
+`Description=Cloudflare DNS Dynamic IP Updater`  
+  
+`[Service]`  
+`User=root`  
+`Group=root`  
+`ExecStart=/bin/python3 /opt/cf-dyn-updater/cf-dyn-ip-updater.py`  
+`ExecStop=/usr/bin/7days-server stop`  
+`KillMode=none`  
+`Restart=always`  
+`RestartSec=120`  
+`Type=simple`  
+  
+`[Install]`  
+`WantedBy=multi-user.target`  
