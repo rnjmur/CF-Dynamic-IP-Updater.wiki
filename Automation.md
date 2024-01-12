@@ -22,12 +22,12 @@ Add the following line:
 
 I will explain this line for those not familiar with crontab and you can modify it as you see fit.  You can run man crontab or do a google search to find out more about the values that can be configured.  
 0 = at 0 minutes  
-\\*/2 = at every hour divided by two which equals every 30 minutes  
-\\* = every day of the month  
-\\* = every month  
-\\* = every day of the week  
+\*/2 = at every hour divided by two which equals every 30 minutes  
+\* = every day of the month  
+\* = every month  
+\* = every day of the week  
 /opt/cf-dyn-updater/cf-dyn-ip-updater.sh = the command we are executing  
-\\>/dev/null 2>&1 = redirect output into a "null" device, so basically discard it
+>/dev/null 2>&1 = redirect output into a "null" device, so basically discard it
 
 When finished exit crontab and be sure you save it and Viola!, you should now run the cf-dyn-ip-updater every 30 minutes.
 
