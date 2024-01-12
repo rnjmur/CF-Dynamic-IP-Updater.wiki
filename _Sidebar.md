@@ -11,6 +11,7 @@
   * ### [Linux][sublinux]
     * #### [Cron][cron]
     * #### [Daemon][daemon]
+  * ### [Windows][subwindows]
 
 [home]: https://github.com/rnjmur/CF-Dynamic-IP-Updater/wiki/
 [prereq]: https://github.com/rnjmur/CF-Dynamic-IP-Updater/wiki/Prerequisites
@@ -24,3 +25,4 @@
 [sublinux]: https://github.com/rnjmur/CF-Dynamic-IP-Updater/wiki/Automation#linux
 [cron]: https://github.com/rnjmur/CF-Dynamic-IP-Updater/wiki/Automation#running-in-crontab
 [daemon]: https://github.com/rnjmur/CF-Dynamic-IP-Updater/wiki/Automation#running-as-a-daemon
+[subwindows]: https://github.com/rnjmur/CF-Dynamic-IP-Updater/wiki/Automation#
