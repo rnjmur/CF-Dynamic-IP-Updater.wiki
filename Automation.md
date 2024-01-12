@@ -21,7 +21,7 @@ Add the following line:
 `0 */2 * * *    /opt/cf-dyn-updater/cf-dyn-ip-updater.sh >/dev/null 2>&1`
 
 I will explain this line for those not familiar with crontab and you can modify it as you see fit.  You can run man crontab or do a google search to find out more about the values that can be configured.  
-0 = at 0 minutes - Script runs at the 0 minute mark, ex. 1:00, 2:00, 3:00, etc.  If you set this to \* it will run every minute (do not do this!)
+0 = at 0 minutes - Script runs at the 0 minute mark  
 \*/2 = at every hour divided by two which equals every 30 minutes  
 \* = every day of the month  
 \* = every month  
@@ -29,7 +29,7 @@ I will explain this line for those not familiar with crontab and you can modify 
 /opt/cf-dyn-updater/cf-dyn-ip-updater.sh = the command we are executing  
 \>/dev/null 2>&1 = redirect output into a "null" device, so basically discard it
 
-When finished exit crontab and be sure you save it and Viola!, you should now run the cf-dyn-ip-updater every 30 minutes.
+When finished exit crontab and be sure you save it and Viola!, cron should now run the cf-dyn-ip-updater every 30 minutes.
 
 I will answer a quick question that you may think of - why not use `/bin/python3 /opt/cf-dyn-updater/cf-dyn-ip-updater.py` instead of `/opt/cf-updater/cf-dyn-ip-updater.sh`?  I cannot give a full techincal explaination on the reasons but I have messed around enough that I find running python scripts directly from crontab causes all kinds of issues, from $PATH issues to import issues.  Suffice it to say, I typically just create a shell script to run python from crontab and I almost never have issues.  Feel free to play around with the crontab config; don't let my bad experiences persuade you from experimenting!  
 
