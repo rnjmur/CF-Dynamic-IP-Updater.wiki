@@ -1,4 +1,4 @@
-Instructions:
+# Instructions:
 
 To run the program you need:  
 Python 3.8 or newer  
@@ -8,7 +8,7 @@ Cloudflare Global API Token
 To install the requests module for python do the following:  
 "pip install requests"
 
-**Cloudflare Token:**  
+## Cloudflare Token:  
 To obtain an API Token from Cloudflare you must log into your account.  
 Once logged into Cloudflare click the account dropdown at the top right of the page and select "My Profile".  
 In My Profile on the Navigation bar on the left select "API Tokens".  
@@ -22,7 +22,7 @@ In the Create Token page set following settings:
 
 Additional info about Cloudflare API Tokens can be found at [Cloudflare API Tokens](https://developers.cloudflare.com/fundamentals/api/get-started/create-token/)
 
-**Config File:**  
+## Config File:  
 The cfauth.ini file contains the config used to access the CloudFlare API.  You can use other config files and specify them using the `-c:`filename or `--config:`filename switches  
 Any configuration files (ex. cfauth.ini) permissions should be set to 'chmod 600' or 'chmod 640' to prevent unauthorized users from viewing the file and possibly acquiring your Cloudflare API Token.
 
@@ -44,7 +44,7 @@ You should only have a [zone_X] section if it is being used. You can a maximum o
 
 You can run the query switch (-q) from the main program to get the needed zone and record ids.
 
-**Main Program (cf-dyn-ip-updater.py):**  
+## Main Program (cf-dyn-ip-updater.py):  
 It is recommended to set the main program (cf-dyn-ip-updater.py) permissions to 'chmod 750' to prevent unauthorized users from running the command and possibly getting your Cloudflare API Token.
 
 Possible switches:
