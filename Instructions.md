@@ -21,7 +21,7 @@ In the Create Token page set following settings:
 * TTL:  Leave blank  (You can set a TTL if you want the tokens to automatically expire at a certain date)
 
 **Config File:**  
-The cfauth.ini file contains the config used to access the CloudFlare API.  You can use other config files and specify them using the `-c:``<filename>` or `--config:``<filename>` switches  
+The cfauth.ini file contains the config used to access the CloudFlare API.  You can use other config files and specify them using the `-c:`filename or `--config:`filename switches  
 Any configuration files (ex. cfauth.ini) permissions should be set to 'chmod 600' or 'chmod 640' to prevent unauthorized users from viewing the file and possibly acquiring your Cloudflare API Token.
 
 The [global] section has the time_wait setting in seconds. This is used for the wait time between queries when running as a service or daemon.
