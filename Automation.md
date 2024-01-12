@@ -21,7 +21,7 @@ Add the following line:
 `0 */2 * * *    /opt/cf-dyn-updater/cf-dyn-ip-updater.sh >/dev/null 2>&1`
 
 I will explain this line for those not familiar with crontab and you can modify it as you see fit.  You can run man crontab or do a google search to find out more about the values that can be configured.  
-0 = at 0 minutes  
+0 = at 0 minutes - Script runs at the 0 minute mark, ex. 1:00, 2:00, 3:00, etc.  If you set this to \* it will run every minute (do not do this!)
 \*/2 = at every hour divided by two which equals every 30 minutes  
 \* = every day of the month  
 \* = every month  
