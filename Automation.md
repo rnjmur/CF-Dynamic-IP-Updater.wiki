@@ -64,7 +64,7 @@ You can run `sudo systemctl status cf-dyn-ip-updater` to ensure the process is r
 
 # Windows
 
-If using windows I would advise you to use the standalone windows executable in the Releases.
+If using Windows I would advise you to use the standalone windows executable in the [Releases](https://github.com/rnjmur/CF-Dynamic-IP-Updater/releases/tag/v1.0) section.  
 On Windows you just need to create a Task in the Task Scheduler.  
 You can go to search and type in `Task Scheduler`.  
 In Task scheduler select `Create Task`.  
