@@ -20,6 +20,8 @@ In the Create Token page set following settings:
 * Client IP Address Filtering:  Leave Blank
 * TTL:  Leave blank  (You can set a TTL if you want the tokens to automatically expire at a certain date)
 
+Additional info about Cloudflare API Tokens can be found at [Cloudflare API Tokens](https://developers.cloudflare.com/fundamentals/api/get-started/create-token/)
+
 **Config File:**  
 The cfauth.ini file contains the config used to access the CloudFlare API.  You can use other config files and specify them using the `-c:`filename or `--config:`filename switches  
 Any configuration files (ex. cfauth.ini) permissions should be set to 'chmod 600' or 'chmod 640' to prevent unauthorized users from viewing the file and possibly acquiring your Cloudflare API Token.
