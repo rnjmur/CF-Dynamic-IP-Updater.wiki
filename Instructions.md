@@ -51,7 +51,7 @@ Possible switches:
 
 `-h` or `--help`: Print the help message  
 `-q` or `--query`: Display Cloudflare zone ids for use in config file  
--s or --service: Use this if you are running this as a service  
+`-s` or `--service`: Use this if you are running this as a service  
 `-c:` or `--config:`: This will use an alternate configuration file. If omitted the default config file cfauth.ini will be used. Usage example: -c:myconfig.ini  
 The query tool will print your zone info to the screen. It also outputs the zone_id and record_id lines so you can copy and paste them into your cfauth.ini file at the end of the output. In order for the query to work you must have a bearer_token configured in [zone_1] of the cfauth.ini file.
 <New in V1.0> - the query tool will query zones for any additional configured bearer_tokens in the configuration file.
