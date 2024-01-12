@@ -27,7 +27,7 @@ I will explain this line for those not familiar with crontab and you can modify 
 \* = every month  
 \* = every day of the week  
 /opt/cf-dyn-updater/cf-dyn-ip-updater.sh = the command we are executing  
->/dev/null 2>&1 = redirect output into a "null" device, so basically discard it
+\>/dev/null 2>&1 = redirect output into a "null" device, so basically discard it
 
 When finished exit crontab and be sure you save it and Viola!, you should now run the cf-dyn-ip-updater every 30 minutes.
 
