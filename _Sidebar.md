@@ -1,9 +1,9 @@
 # Menu
-* [## Home][home]
-* [## Prerequisites][prereq]
-* [## Instructions][instructs]
-* [## Config File][config]
-* [## Main Program][main]
+* ## [Home][home]
+* ## [Prerequisites][prereq]
+* ## [Instructions][instructs]
+* ## [Config File][config]
+* ## [Main Program][main]
 
 [home]: https://github.com/rnjmur/CF-Dynamic-IP-Updater/wiki/
 [prereq]: https://github.com/rnjmur/CF-Dynamic-IP-Updater/wiki/Prerequisites
