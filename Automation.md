@@ -64,6 +64,7 @@ You can run `sudo systemctl status cf-dyn-ip-updater` to ensure the process is r
 
 # Windows
 
+If using windows I would advise you to use the standalone windows executable in the Releases.
 On Windows you just need to create a Task in the Task Scheduler.  
 You can go to search and type in `Task Scheduler`.  
 In Task scheduler select `Create Task`.  
@@ -72,4 +73,4 @@ You can optionally enter a Description.
 Click the `Change User or Group` button, enter `SYSTEM` in the input box and click `Check Names` then click `OK`.  
 Click the `Triggers` tab and change the `Begin the task:` setting to `At startup` then select the `Repeat task every:` checkbox and set your interval.  I set mine to `30 minutes` then change the `for a duration of:` setting to `Indefinitely`.  Ensure the `Enabled` checkbox is checked.  
 Next go to the `Actions` tab and click the `New...` button.  
-In the `New Action` pop up set the `Action:` to `Start a Program` then click the `Browse` button then find your `cf-dyn-ip-updater.py` program and click `Open` then click the `OK` button. You may need to set the program to start the Python3 executable then in the `Edit Action` window add the program name `cf-dyn-ip-updater.py` into the `Add arguments (optional):` section. This may be needed depending on if you have Python3 set to execute `.py` files automatically or not when you installed Python3.  
+In the `New Action` pop up set the `Action:` to `Start a Program` then click the `Browse` button then find your `cf-dyn-ip-updater` program and click `Open` then click the `OK` button. If when you installed Python3 you did not set to execute `.py` files automatically or do not have Python3 in your `PATH` you may need to set the program to start the Python3 executable then in the `Edit Action` window add the program name `cf-dyn-ip-updater.py` into the `Add arguments (optional):` section if you are using the python source instead of the windows executable.  
