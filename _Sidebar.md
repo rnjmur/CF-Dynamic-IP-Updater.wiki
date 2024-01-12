@@ -25,4 +25,4 @@
 [sublinux]: https://github.com/rnjmur/CF-Dynamic-IP-Updater/wiki/Automation#linux
 [cron]: https://github.com/rnjmur/CF-Dynamic-IP-Updater/wiki/Automation#running-in-crontab
 [daemon]: https://github.com/rnjmur/CF-Dynamic-IP-Updater/wiki/Automation#running-as-a-daemon
-[subwindows]: https://github.com/rnjmur/CF-Dynamic-IP-Updater/wiki/Automation#
+[subwindows]: https://github.com/rnjmur/CF-Dynamic-IP-Updater/wiki/Automation#windows
